@@ -14,3 +14,6 @@ La implementación organiza la experiencia en tres niveles y combina informació
 
 ![Imagen del proyecto](https://raw.githubusercontent.com/2605-ac/Portafolio/main/imagenes/body-lab.jpeg)
 
+## Video demostrativo
+
+[Ver demostración de Body Lab](https://youtube.com/shorts/NTXIsMAK8-A?si=9HcXsiSXdRoISOhC)
